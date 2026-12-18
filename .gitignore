@@ -1,0 +1,4 @@
+progreso*.json
+progreso*.json.tmp
+encargos/
+*.class
